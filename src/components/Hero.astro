@@ -1,495 +1,108 @@
----
-// EarthSatelliteHero.astro
-// Hero section with 3D Earth & Satellite visualization
----
-
-<section id="hero-section">
-    <div id="earth-satellite-container"></div>
-
-    <div class="hero-content">
-        <div class="space-y-8">
-            <div
-                class="inline-flex items-center px-4 py-2 bg-cyan-500/10 border border-cyan-500/30 rounded-full"
-            >
-                <span
-                    class="w-2 h-2 bg-cyan-400 rounded-full mr-2 animate-pulse"
-                ></span>
-                <span class="text-cyan-400 text-sm">Available for Projects</span
-                >
-            </div>
-
-            <h1 class="text-5xl lg:text-7xl font-bold leading-tight">
-                <span class="text-white">Geomatics</span><br />
-                <span class="gradient-text">Engineer</span><br />
-                <span class="text-slate-400 text-4xl lg:text-5xl"
-                    >& Senior Software Developer</span
-                >
-            </h1>
-
-            <p class="text-xl text-slate-400 max-w-xl">
-                Bridging the gap between <span class="text-cyan-400"
-                    >Geographic Information Systems</span
-                >,
-                <span class="text-emerald-400">Remote Sensing</span>, and
-                <span class="text-blue-400">Modern Software Development</span> to
-                build innovative spatial solutions.
-            </p>
-
-            <div class="flex flex-wrap gap-4">
-                <a
-                    href="#projects"
-                    class="px-8 py-4 bg-gradient-to-r from-cyan-500 to-emerald-500 rounded-lg font-semibold hover:opacity-90 transition transform hover:scale-105"
-                >
-                    View My Work
-                </a>
-                <a
-                    href="#contact"
-                    class="px-8 py-4 border border-slate-600 rounded-lg font-semibold hover:border-cyan-500 hover:text-cyan-400 transition"
-                >
-                    Get In Touch
-                </a>
-            </div>
-
-            <div class="flex items-center space-x-6 pt-4">
-                <a
-                    href="https://www.github.com/kaditya97"
-                    class="text-slate-400 hover:text-cyan-400 text-2xl transition"
-                    target="_blank"
-                    ><i class="fab fa-github"></i></a
-                >
-                <a
-                    href="https://www.linkedin.com/in/kaditya97/"
-                    class="text-slate-400 hover:text-cyan-400 text-2xl transition"
-                    target="_blank"
-                    ><i class="fab fa-linkedin"></i></a
-                >
-                <a
-                    href="https://twitter.com/kaditya97"
-                    class="text-slate-400 hover:text-cyan-400 text-2xl transition"
-                    target="_blank"
-                    ><i class="fab fa-twitter"></i></a
-                >
-                <a
-                    href="mailto:aditya.kushwaha@opengeohub.org"
-                    class="text-slate-400 hover:text-cyan-400 text-2xl transition"
-                    ><i class="fas fa-envelope"></i></a
-                >
-            </div>
-        </div>
-    </div>
-    <div
-        class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce"
-    >
-        <i class="fas fa-chevron-down text-cyan-400 text-2xl"></i>
-    </div>
+<section class="hero" id="top">
+	<div class="wrap grid">
+		<div>
+			<h1>I lead the building of AI that understands the Earth.</h1>
+			<p class="lead">
+				I’m Aditya, a geomatics engineer turned technical lead. I guide geospatial products from
+				research idea to working platform, bringing together agentic AI, RAG, GIS and remote sensing.
+			</p>
+			<p class="now">
+				Currently Senior Software Engineer at
+				<a href="https://opengeohub.org/">OpenGeoHub Foundation</a> in the Netherlands, and
+				development lead of <a href="https://stac-gis.opengeohub.org/">STAC-GIS</a>.
+			</p>
+			<div class="actions">
+				<a class="button" href="#work">See my work</a>
+				<a class="button quiet" href="#contact">Get in touch</a>
+			</div>
+		</div>
+		<svg
+			class="portrait"
+			viewBox="-110 -40 1260 1260"
+			role="img"
+			aria-label="Portrait of Aditya Kushwaha"
+		>
+			<defs>
+				<clipPath id="portrait-clip">
+					<rect x="0" y="0" width="992" height="590" />
+					<path d="M991 590C990 638 979 688 963 734C947 779 924 824 896 863C867 902 832 938 793 966C754 994 708 1015 662 1029C617 1042 567 1047 520 1047C473 1047 423 1041 378 1027C333 1013 287 992 248 964C210 936 177 898 150 859C123 820 103 775 88 730C73 685 62 638 59 590C56 542 59 491 72 444C85 398 108 351 137 312C166 273 205 239 245 212C285 185 331 163 377 149C423 136 473 129 520 131C567 133 616 145 660 161C703 177 745 200 784 227C822 254 860 285 890 321C921 357 950 400 967 445C983 490 992 542 991 590Z" />
+				</clipPath>
+			</defs>
+			<g class="contours">
+				<path d="M1039 590C1038 643 1024 698 1006 748C988 798 964 847 933 890C902 932 863 973 820 1003C777 1032 725 1053 675 1067C625 1081 572 1086 520 1087C468 1087 414 1082 365 1068C315 1053 264 1030 223 999C182 968 147 924 119 881C90 839 70 790 53 742C36 693 20 642 15 590C11 538 11 480 24 429C38 378 65 325 97 283C129 240 173 203 218 174C262 144 312 120 363 106C413 92 469 86 520 90C571 94 623 110 670 128C717 147 761 172 803 200C846 228 889 258 924 296C959 335 994 381 1013 430C1032 479 1040 537 1039 590Z" />
+				<path d="M1088 590C1087 648 1071 708 1052 763C1033 818 1008 873 973 919C939 966 895 1010 848 1041C800 1072 742 1092 688 1106C633 1121 576 1127 520 1128C464 1128 404 1127 351 1111C297 1096 241 1069 197 1035C153 1000 118 951 88 904C58 857 37 806 16 754C-4 701 -25 647 -32 590C-39 533 -41 469 -26 413C-12 356 20 299 56 253C91 206 139 165 188 133C237 101 292 73 348 59C403 45 465 42 520 48C575 54 630 77 680 97C731 118 777 144 823 173C870 201 921 230 960 270C1000 310 1040 361 1062 414C1083 467 1090 532 1088 590Z" />
+				<path d="M1143 590C1141 654 1126 720 1105 780C1085 841 1058 903 1020 954C982 1004 931 1050 878 1082C825 1115 761 1132 701 1148C642 1163 581 1172 520 1174C459 1176 393 1178 334 1162C276 1145 215 1113 169 1074C122 1035 88 978 56 927C24 876 -1 823 -24 767C-48 711 -77 652 -86 590C-96 528 -98 456 -82 394C-66 333 -29 271 10 219C49 168 101 122 154 86C207 51 269 19 330 5C391 -9 460 -7 520 3C580 13 636 43 690 66C744 89 793 114 845 143C897 172 957 198 1002 240C1047 282 1092 338 1116 397C1139 455 1144 526 1143 590Z" />
+			</g>
+			<path class="ground" d="M991 590C990 638 979 688 963 734C947 779 924 824 896 863C867 902 832 938 793 966C754 994 708 1015 662 1029C617 1042 567 1047 520 1047C473 1047 423 1041 378 1027C333 1013 287 992 248 964C210 936 177 898 150 859C123 820 103 775 88 730C73 685 62 638 59 590C56 542 59 491 72 444C85 398 108 351 137 312C166 273 205 239 245 212C285 185 331 163 377 149C423 136 473 129 520 131C567 133 616 145 660 161C703 177 745 200 784 227C822 254 860 285 890 321C921 357 950 400 967 445C983 490 992 542 991 590Z" />
+			<g class="contours inner">
+				<path d="M932 590C932 632 920 676 905 715C891 755 869 792 845 826C820 859 790 892 757 916C723 940 683 959 644 971C604 982 561 986 520 985C479 984 437 978 398 966C359 954 318 937 285 913C252 889 222 857 200 823C177 789 161 750 148 711C135 672 126 631 123 590C120 549 119 504 129 463C140 422 159 380 184 346C209 312 245 283 280 260C316 238 356 220 396 209C436 199 479 193 520 194C561 196 602 206 640 220C678 234 713 256 746 279C779 302 811 328 838 359C865 389 893 425 909 464C924 502 933 548 932 590Z" />
+				<path d="M870 590C870 625 858 663 845 696C832 729 812 759 791 787C770 815 746 842 718 862C690 883 657 900 624 910C591 920 554 922 520 921C486 919 451 913 418 903C386 892 352 879 324 859C297 840 271 813 251 785C232 757 220 723 210 691C199 658 192 625 189 590C186 555 184 518 191 483C199 449 214 411 235 383C256 354 287 329 317 311C348 293 383 281 417 272C451 264 486 260 520 261C554 263 589 270 620 282C651 294 680 312 708 332C735 351 761 373 784 398C807 423 832 452 846 484C860 516 870 555 870 590Z" />
+				<path d="M805 590C806 619 796 650 785 676C774 703 756 726 738 748C720 770 701 792 679 808C656 825 631 841 604 849C578 857 548 859 520 858C492 856 465 849 439 840C413 832 386 821 364 805C341 790 319 770 304 747C288 725 278 698 270 671C262 645 257 618 255 590C253 562 250 532 255 504C260 476 270 444 287 421C303 397 330 377 355 362C380 348 410 341 437 335C465 329 493 327 520 328C547 329 575 334 600 343C625 352 649 367 671 383C693 398 713 416 731 436C750 457 770 479 783 505C795 530 805 561 805 590Z" />
+			</g>
+			<image
+				href="/images/aditya.webp"
+				width="992"
+				height="1056"
+				clip-path="url(#portrait-clip)"
+			/>
+		</svg>
+	</div>
 </section>
 
 <style>
-    #hero-section {
-        position: relative;
-        width: 100%;
-        height: 100vh;
-        margin: 0;
-        overflow: hidden;
-        background-color: #000;
-        display: flex;
-        align-items: center;
-    }
-
-    #earth-satellite-container {
-        position: absolute;
-        top: 0;
-        right: 0;
-        width: 50%;
-        height: 100%;
-        z-index: 1;
-    }
-
-    #earth-satellite-container canvas {
-        display: block;
-    }
-
-    .hero-content {
-        position: relative;
-        z-index: 10;
-        width: 50%;
-        padding: 0 0 0 10%;
-        color: white;
-    }
-
-    .text-content {
-        max-width: 600px;
-    }
-
-    .hero-title {
-        font-size: clamp(2.5rem, 5vw, 4rem);
-        font-weight: 800;
-        line-height: 1.1;
-        margin: 0 0 1.5rem 0;
-        background: linear-gradient(135deg, #ffffff 0%, #60a5fa 100%);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
-        background-clip: text;
-        animation: fadeInUp 1s ease-out;
-    }
-
-    .hero-subtitle {
-        font-size: clamp(1rem, 2vw, 1.25rem);
-        line-height: 1.6;
-        margin: 0 0 2rem 0;
-        color: rgba(255, 255, 255, 0.8);
-        animation: fadeInUp 1s ease-out 0.2s backwards;
-    }
-
-    .hero-actions {
-        display: flex;
-        gap: 1rem;
-        flex-wrap: wrap;
-        animation: fadeInUp 1s ease-out 0.4s backwards;
-    }
-
-    .btn {
-        padding: 1rem 2rem;
-        font-size: 1rem;
-        font-weight: 600;
-        border: none;
-        border-radius: 8px;
-        cursor: pointer;
-        transition: all 0.3s ease;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-    }
-
-    .btn-primary {
-        background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
-        color: white;
-        box-shadow: 0 4px 15px rgba(59, 130, 246, 0.4);
-    }
-
-    .btn-primary:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 6px 20px rgba(59, 130, 246, 0.6);
-    }
-
-    .btn-secondary {
-        background: rgba(255, 255, 255, 0.1);
-        color: white;
-        border: 2px solid rgba(255, 255, 255, 0.3);
-        backdrop-filter: blur(10px);
-    }
-
-    .btn-secondary:hover {
-        background: rgba(255, 255, 255, 0.2);
-        border-color: rgba(255, 255, 255, 0.5);
-        transform: translateY(-2px);
-    }
-
-    @keyframes fadeInUp {
-        from {
-            opacity: 0;
-            transform: translateY(30px);
-        }
-        to {
-            opacity: 1;
-            transform: translateY(0);
-        }
-    }
-
-    /* Responsive Design */
-    @media (max-width: 968px) {
-        #hero-section {
-            flex-direction: column;
-            justify-content: center;
-        }
-
-        #earth-satellite-container {
-            width: 100%;
-            height: 50%;
-            top: 0;
-            right: 0;
-            opacity: 0.3;
-        }
-
-        .hero-content {
-            width: 100%;
-            padding: 2rem;
-            text-align: center;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .text-content {
-            max-width: 500px;
-        }
-
-        .hero-actions {
-            justify-content: center;
-        }
-    }
-
-    @media (max-width: 640px) {
-        .hero-title {
-            font-size: 2rem;
-        }
-
-        .hero-subtitle {
-            font-size: 1rem;
-        }
-
-        .btn {
-            padding: 0.875rem 1.5rem;
-            font-size: 0.9rem;
-        }
-
-        .hero-actions {
-            flex-direction: column;
-            width: 100%;
-        }
-
-        .btn {
-            width: 100%;
-        }
-    }
+	.hero {
+		padding-block: clamp(40px, 7vw, 96px);
+	}
+	.grid {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) minmax(0, 480px);
+		gap: clamp(32px, 5vw, 72px);
+		align-items: center;
+	}
+	h1 {
+		font-size: clamp(36px, 5.4vw, 64px);
+		line-height: 1.06;
+		letter-spacing: -0.025em;
+		margin: 0 0 24px;
+		max-width: 13em;
+	}
+	.lead {
+		font-size: clamp(18px, 1.7vw, 21px);
+		max-width: 35em;
+		margin: 0 0 16px;
+	}
+	.now {
+		color: var(--muted);
+		max-width: 38em;
+		margin: 0 0 32px;
+	}
+	.actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 12px;
+	}
+	.portrait {
+		display: block;
+		width: 100%;
+	}
+	.ground {
+		fill: #dfe6e0;
+	}
+	.contours {
+		fill: none;
+		stroke: #c3cec6;
+		stroke-width: 2.5;
+	}
+	.inner {
+		stroke: #cbd6cd;
+	}
+	@media (max-width: 760px) {
+		.grid {
+			grid-template-columns: minmax(0, 1fr);
+		}
+		.portrait {
+			max-width: 380px;
+			margin-inline: auto;
+		}
+	}
 </style>
-
-<script>
-    import * as THREE from "three";
-
-    class OrbitControls {
-        constructor(camera, domElement) {
-            this.camera = camera;
-            this.domElement = domElement;
-            this.enableDamping = true;
-            this.dampingFactor = 0.05;
-            this.enableZoom = false;
-            this.enablePan = false;
-
-            this.rotateSpeed = 1.0;
-            this.isRotating = false;
-            this.rotateStart = new THREE.Vector2();
-            this.rotateEnd = new THREE.Vector2();
-            this.rotateDelta = new THREE.Vector2();
-
-            this.spherical = new THREE.Spherical();
-            this.sphericalDelta = new THREE.Spherical();
-
-            this.target = new THREE.Vector3();
-            this.offset = new THREE.Vector3();
-
-            this.init();
-        }
-
-        init() {
-            this.domElement.addEventListener(
-                "mousedown",
-                this.onMouseDown.bind(this),
-            );
-            this.domElement.addEventListener(
-                "mousemove",
-                this.onMouseMove.bind(this),
-            );
-            this.domElement.addEventListener(
-                "mouseup",
-                this.onMouseUp.bind(this),
-            );
-            this.domElement.addEventListener(
-                "touchstart",
-                this.onTouchStart.bind(this),
-            );
-            this.domElement.addEventListener(
-                "touchmove",
-                this.onTouchMove.bind(this),
-            );
-            this.domElement.addEventListener(
-                "touchend",
-                this.onTouchEnd.bind(this),
-            );
-        }
-
-        onMouseDown(e) {
-            this.isRotating = true;
-            this.rotateStart.set(e.clientX, e.clientY);
-        }
-
-        onMouseMove(e) {
-            if (!this.isRotating) return;
-            this.rotateEnd.set(e.clientX, e.clientY);
-            this.rotateDelta
-                .subVectors(this.rotateEnd, this.rotateStart)
-                .multiplyScalar(this.rotateSpeed);
-            this.sphericalDelta.theta =
-                (2 * Math.PI * this.rotateDelta.x) /
-                this.domElement.clientHeight;
-            this.sphericalDelta.phi =
-                (2 * Math.PI * this.rotateDelta.y) /
-                this.domElement.clientHeight;
-            this.rotateStart.copy(this.rotateEnd);
-        }
-
-        onMouseUp() {
-            this.isRotating = false;
-        }
-
-        onTouchStart(e) {
-            if (e.touches.length === 1) {
-                this.isRotating = true;
-                this.rotateStart.set(
-                    e.touches[0].clientX,
-                    e.touches[0].clientY,
-                );
-            }
-        }
-
-        onTouchMove(e) {
-            if (!this.isRotating || e.touches.length !== 1) return;
-            this.rotateEnd.set(e.touches[0].clientX, e.touches[0].clientY);
-            this.rotateDelta
-                .subVectors(this.rotateEnd, this.rotateStart)
-                .multiplyScalar(this.rotateSpeed);
-            this.sphericalDelta.theta =
-                (2 * Math.PI * this.rotateDelta.x) /
-                this.domElement.clientHeight;
-            this.sphericalDelta.phi =
-                (2 * Math.PI * this.rotateDelta.y) /
-                this.domElement.clientHeight;
-            this.rotateStart.copy(this.rotateEnd);
-        }
-
-        onTouchEnd() {
-            this.isRotating = false;
-        }
-
-        update() {
-            this.offset.copy(this.camera.position).sub(this.target);
-            this.spherical.setFromVector3(this.offset);
-
-            if (this.enableDamping) {
-                this.spherical.theta +=
-                    this.sphericalDelta.theta * this.dampingFactor;
-                this.spherical.phi +=
-                    this.sphericalDelta.phi * this.dampingFactor;
-                this.sphericalDelta.theta *= 1 - this.dampingFactor;
-                this.sphericalDelta.phi *= 1 - this.dampingFactor;
-            } else {
-                this.spherical.theta += this.sphericalDelta.theta;
-                this.spherical.phi += this.sphericalDelta.phi;
-                this.sphericalDelta.set(0, 0, 0);
-            }
-
-            this.spherical.makeSafe();
-            this.offset.setFromSpherical(this.spherical);
-            this.camera.position.copy(this.target).add(this.offset);
-            this.camera.lookAt(this.target);
-        }
-    }
-
-    const container = document.getElementById("earth-satellite-container");
-    if (!container) throw new Error("Container not found");
-
-    // --- SETUP SCENE ---
-    const scene = new THREE.Scene();
-    scene.fog = new THREE.FogExp2(0x000000, 0.002);
-
-    const camera = new THREE.PerspectiveCamera(
-        75,
-        container.clientWidth / container.clientHeight,
-        0.1,
-        1000,
-    );
-    camera.position.z = 5;
-
-    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-    renderer.setSize(container.clientWidth, container.clientHeight);
-    container.appendChild(renderer.domElement);
-
-    const controls = new OrbitControls(camera, renderer.domElement);
-
-    // --- LIGHTING ---
-    const ambientLight = new THREE.AmbientLight(0x333333);
-    scene.add(ambientLight);
-
-    const sunLight = new THREE.DirectionalLight(0xffffff, 1);
-    sunLight.position.set(5, 3, 5);
-    scene.add(sunLight);
-
-    // --- CREATE EARTH ---
-    const earthGeometry = new THREE.SphereGeometry(2, 32, 32);
-    const textureLoader = new THREE.TextureLoader();
-
-    const earthTexture = textureLoader.load("/earth.jpg");
-
-    const earthMaterial = new THREE.MeshPhongMaterial({
-        map: earthTexture,
-    });
-    const earth = new THREE.Mesh(earthGeometry, earthMaterial);
-    scene.add(earth);
-
-    // --- CREATE SATELLITE ---
-    const orbitContainer = new THREE.Object3D();
-    orbitContainer.rotation.z = 60 * (Math.PI / 180);
-    earth.add(orbitContainer);
-
-    const satellitePivot = new THREE.Object3D();
-    orbitContainer.add(satellitePivot);
-
-    const bodyTexture = textureLoader.load("/metal.jpg");
-    const panelTexture = textureLoader.load("/solar.jpg");
-
-    const satGeo = new THREE.BoxGeometry(0.08, 0.2, 0.2);
-    const satMat = new THREE.MeshStandardMaterial({
-        map: bodyTexture,
-        roughness: 0.4,
-        metalness: 0.6,
-    });
-    const satellite = new THREE.Mesh(satGeo, satMat);
-
-    const panelGeo = new THREE.BoxGeometry(1, 0.01, 0.2);
-    const panelMat = new THREE.MeshStandardMaterial({
-        map: panelTexture,
-        emissive: 0xffffff,
-        emissiveMap: panelTexture,
-        emissiveIntensity: 0.2,
-    });
-
-    const leftPanel = new THREE.Mesh(panelGeo, panelMat);
-    leftPanel.position.set(0, 0, 0);
-    leftPanel.rotation.z = Math.PI / 2;
-    satellite.add(leftPanel);
-
-    satellite.position.set(2.5, 0, 0);
-    satellitePivot.add(satellite);
-
-    // --- STARS BACKGROUND ---
-    const starGeo = new THREE.BufferGeometry();
-    const starCount = 1000;
-    const starPos = new Float32Array(starCount * 3);
-    for (let i = 0; i < starCount * 3; i++) {
-        starPos[i] = (Math.random() - 0.5) * 100;
-    }
-    starGeo.setAttribute("position", new THREE.BufferAttribute(starPos, 3));
-    const starMat = new THREE.PointsMaterial({ color: 0xffffff, size: 0.1 });
-    const stars = new THREE.Points(starGeo, starMat);
-    scene.add(stars);
-
-    // --- ANIMATION LOOP ---
-    function animate() {
-        requestAnimationFrame(animate);
-        controls.update();
-
-        earth.rotation.y += 0.0005;
-        satellitePivot.rotation.y += 0.015;
-        satellite.rotation.y += 0.01;
-
-        renderer.render(scene, camera);
-    }
-
-    animate();
-
-    // --- HANDLE RESIZE ---
-    window.addEventListener("resize", () => {
-        camera.aspect = container.clientWidth / container.clientHeight;
-        camera.updateProjectionMatrix();
-        renderer.setSize(container.clientWidth, container.clientHeight);
-    });
-</script>

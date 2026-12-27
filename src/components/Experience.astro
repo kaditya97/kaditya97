@@ -1,0 +1,177 @@
+---
+const places = [
+	{
+		org: 'OpenGeoHub Foundation',
+		place: 'Netherlands',
+		roles: [
+			{
+				dates: 'Nov 2025 to now',
+				title: 'Senior Software Engineer',
+				text: 'Leading development of STAC-GIS and bringing LLMs, RAG and agentic workflows to geospatial data discovery, alongside work on EcoDataCube and OpenLandMap.',
+				current: true,
+			},
+		],
+	},
+	{
+		org: 'Naxa',
+		place: 'Nepal',
+		roles: [
+			{
+				dates: 'Apr 2024 to Nov 2025',
+				title: 'Technical Lead',
+				text: 'Led a team of developers designing and scaling geospatial platforms across multiple domains.',
+			},
+			{
+				dates: 'May 2023 to Apr 2024',
+				title: 'Team Lead',
+				text: 'Mentored junior developers, introduced best practices for full-stack and GIS development, and improved system performance.',
+			},
+			{
+				dates: 'Oct 2021 to May 2023',
+				title: 'Python Developer',
+				text: 'Built GIS applications for humanitarian response, crisis monitoring and climate resilience.',
+			},
+		],
+	},
+	{
+		org: 'Geoinformatics Center, Asian Institute of Technology',
+		place: 'Thailand',
+		roles: [{ dates: 'Jun to Aug 2021', title: 'Intern' }],
+	},
+	{
+		org: 'Center for Space Science and Geomatics Studies',
+		place: 'Nepal',
+		roles: [{ dates: 'Feb to Aug 2020', title: 'GIS Developer' }],
+	},
+	{
+		org: 'Pashchimanchal Campus, Tribhuvan University',
+		place: 'Nepal',
+		roles: [{ dates: '2017 to 2021', title: 'Bachelor’s degree, Geomatics Engineering' }],
+	},
+];
+---
+
+<section class="band" id="experience">
+	<div class="wrap">
+		<h2>Experience</h2>
+		<ol class="timeline">
+			{
+				places.map((p) => (
+					<li class="place">
+						<p class="org">
+							<strong>{p.org}</strong>
+							<span>{p.place}</span>
+						</p>
+						<ol>
+							{p.roles.map((r) => (
+								<li class:list={['role', { current: r.current }]}>
+									<p class="dates">{r.dates}</p>
+									<h3>{r.title}</h3>
+									{r.text && <p>{r.text}</p>}
+								</li>
+							))}
+						</ol>
+					</li>
+				))
+			}
+		</ol>
+	</div>
+</section>
+
+<style>
+	ol {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+	p,
+	h3 {
+		margin: 0;
+	}
+	.place {
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr);
+	}
+	.org {
+		padding-right: 40px;
+		text-align: right;
+		line-height: 1.4;
+	}
+	.org strong {
+		display: block;
+		font-weight: 600;
+	}
+	.org span,
+	.dates {
+		color: var(--muted);
+		font-size: 15px;
+	}
+	/* Each role draws its own stretch of the line, so the pieces join into one. */
+	.role {
+		position: relative;
+		padding: 0 0 44px 40px;
+	}
+	.role::before {
+		content: '';
+		position: absolute;
+		left: -1px;
+		top: 12px;
+		bottom: -12px;
+		width: 2px;
+		background: #b9c6bd;
+	}
+	.role::after {
+		content: '';
+		position: absolute;
+		box-sizing: border-box;
+		left: -8px;
+		top: 4px;
+		width: 16px;
+		height: 16px;
+		border: 2px solid var(--accent);
+		border-radius: 50%;
+		background: var(--bg);
+	}
+	.current::after {
+		background: var(--accent);
+		box-shadow: 0 0 0 5px #dfe6e0;
+	}
+	.place:last-child .role:last-child {
+		padding-bottom: 0;
+	}
+	.place:last-child .role:last-child::before {
+		display: none;
+	}
+	.role h3 {
+		font-size: 22px;
+		margin-block: 2px 6px;
+	}
+	.role > p:last-child {
+		max-width: 60ch;
+	}
+	@media (max-width: 760px) {
+		.timeline {
+			padding-left: 8px;
+		}
+		.place {
+			grid-template-columns: minmax(0, 1fr);
+		}
+		.org {
+			position: relative;
+			padding: 0 0 14px 30px;
+			text-align: left;
+		}
+		.place:not(:first-child) .org::before {
+			content: '';
+			position: absolute;
+			left: -1px;
+			top: 0;
+			bottom: -12px;
+			width: 2px;
+			background: #b9c6bd;
+		}
+		.role {
+			padding: 0 0 32px 30px;
+		}
+	}
+</style>
